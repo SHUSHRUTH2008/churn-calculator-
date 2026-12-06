@@ -127,6 +127,9 @@ if __name__ == "__main__":
 
 
 ## OUTPUT
+<img width="720" height="163" alt="Screenshot 2026-12-06 202837" src="https://github.com/user-attachments/assets/d136eb0d-43ff-4b36-90e5-27110c786f42" />
+<img width="1917" height="803" alt="Screenshot 2026-12-06 202729" src="https://github.com/user-attachments/assets/adf75694-750a-47d3-a4b2-28e59e352868" />
+
 
 
 
