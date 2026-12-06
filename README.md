@@ -1,5 +1,5 @@
 # EX.No: 03 
-## Date:
+## Date:6/12/26
 ## Aim
 
 To develop a web application using Python that calculates the Customer Churn Rate from the total number of customers at the start of a period and the number of customers lost. The application is served by a Python server (server.py) and renders the results on an HTML page.
@@ -127,8 +127,7 @@ if __name__ == "__main__":
 
 
 ## OUTPUT
-To develop a web application using Python that calculates the Customer Churn Rate from the total number of customers at the start of a period and the number of customers lost. The application is served by a Python server (server.py) and renders the results on an HTML page.
-as created suceessfully
+
 
 
 ## RESULT
