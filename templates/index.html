@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Churn Rate Calculator</title>
+</head>
+<body>
+    <h2>Customer Churn Rate Calculator</h2>
+    <h3>Created by:  SHUSHRUTH M</h3>
+    <hr>
+
+    <form method="POST" action="/">
+        <label>Total Customers at Start:</label><br>
+        <input type="number" name="cstart" min="1" step="any" required><br><br>
+
+        <label>Customers Lost:</label><br>
+        <input type="number" name="clost" min="0" step="any" required><br><br>
+
+        <button type="submit">Calculate</button>
+    </form>
+    <hr>
+
+    <h3>Results</h3>
+    <p>Customers at Start: {{ cstart }}</p>
+    <p>Customers Lost: {{ clost }}</p>
+    <p>Customer Churn Rate: {{ churn }}%</p>
+    <hr>
+
+    <p>Created by:SHUSHRUTH M</p>
+</body>
+</html>
